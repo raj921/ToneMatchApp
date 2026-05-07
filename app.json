@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "ToneMatch",
+    "slug": "ToneMatch",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D0D0D"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "ToneMatch needs camera access to analyze your skin tone and find your perfect foundation match.",
+        "NSPhotoLibraryUsageDescription": "ToneMatch needs photo library access so you can upload a photo for skin analysis."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D0D0D"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ToneMatch needs photo library access so you can upload a photo for skin analysis.",
+          "cameraPermission": "ToneMatch needs camera access to analyze your skin tone."
+        }
+      ]
+    ]
+  }
+}
